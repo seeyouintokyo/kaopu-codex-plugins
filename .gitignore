@@ -3,3 +3,10 @@
 !.env.example
 node_modules/
 .DS_Store
+
+# Local writing drafts and generated article assets are not part of the plugin marketplace.
+docs/
+*.md
+!README.md
+!plugins/**/README.md
+!plugins/**/skills/**/SKILL.md
