@@ -1,0 +1,20 @@
+{
+  "name": "kaopu-codex-plugins",
+  "interface": {
+    "displayName": "Kaopu Codex Plugins"
+  },
+  "plugins": [
+    {
+      "name": "kaopuskill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kaopuskill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

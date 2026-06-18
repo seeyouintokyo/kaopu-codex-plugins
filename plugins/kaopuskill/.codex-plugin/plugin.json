@@ -1,0 +1,24 @@
+{
+  "name": "kaopuskill",
+  "version": "0.1.0+codex.20260618084944",
+  "description": "Cross-check answers with multiple LLM providers from Codex.",
+  "author": {
+    "name": "Kaopu"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Kaopu Skill",
+    "shortDescription": "Cross-check one question with multiple models.",
+    "longDescription": "Kaopu Skill helps Codex verify a question by asking external models, comparing the answers, and summarizing agreement, conflicts, and points that need human judgment.",
+    "developerName": "Kaopu",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Network"
+    ],
+    "defaultPrompt": [
+      "\u67e5\u8bc1\uff1a\u8fd9\u4e2a\u6280\u672f\u5224\u65ad\u662f\u5426\u51c6\u786e\uff1f",
+      "\u67e5\u8bc1\uff1a\u8fd9\u6bb5\u56de\u7b54\u6709\u54ea\u4e9b\u6a21\u578b\u610f\u89c1\u4e0d\u4e00\u81f4\uff1f"
+    ]
+  }
+}
